@@ -1,0 +1,51 @@
+{
+  "date": "2026-06-23",
+  "status": "sanitized_public_backup",
+  "files": [
+    {
+      "source_kind": "sanitized_copy",
+      "file": "外部资料剪藏模板-2026-06-23-1.0.md",
+      "original_name": "外部资料剪藏模板-2026-06-23-1.0.md"
+    },
+    {
+      "source_kind": "sanitized_copy",
+      "file": "Codex资料清洗提示词-2026-06-23-1.0.md",
+      "original_name": "Codex资料清洗提示词-2026-06-23-1.0.md"
+    },
+    {
+      "source_kind": "sanitized_copy",
+      "file": "10_AI长期上下文入口-2026-06-23-1.0.md",
+      "original_name": "10_AI长期上下文入口-2026-06-23-1.0.md"
+    },
+    {
+      "source_kind": "sanitized_copy",
+      "file": "外部资料清洗规则-2026-06-23-1.0.md",
+      "original_name": "外部资料清洗规则-2026-06-23-1.0.md"
+    },
+    {
+      "source_kind": "sanitized_copy",
+      "file": "AI长期上下文读取顺序-2026-06-23-1.0.md",
+      "original_name": "AI长期上下文读取顺序-2026-06-23-1.0.md"
+    },
+    {
+      "source_kind": "sanitized_copy",
+      "file": "WebClipper配置说明-2026-06-23-1.0.md",
+      "original_name": "WebClipper配置说明-2026-06-23-1.0.md"
+    },
+    {
+      "source_kind": "sanitized_copy",
+      "file": "GitHub备份边界清单-2026-06-23-1.0.md",
+      "original_name": "GitHub备份边界清单-2026-06-23-1.0.md"
+    },
+    {
+      "source_kind": "sanitized_copy",
+      "file": "Obsidian外部资料吸收完整方案-2026-06-23-1.0.md",
+      "original_name": "Obsidian外部资料吸收完整方案-2026-06-23-1.0.md"
+    },
+    {
+      "source_kind": "sanitized_copy",
+      "file": "Obsidian外部资料吸收落地修复记录-2026-06-23-1.0.md",
+      "original_name": "Obsidian外部资料吸收落地修复记录-2026-06-23-1.0.md"
+    }
+  ]
+}
