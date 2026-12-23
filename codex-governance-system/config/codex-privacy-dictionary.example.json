@@ -1,0 +1,13 @@
+{
+  "note": "Public example only. Keep real sensitive words in a private local dictionary and do not publish them.",
+  "high": [
+    "<SECRET_TOKEN>",
+    "<APP_ID>",
+    "<CLOUD_ENV_ID>"
+  ],
+  "medium": [
+    "<LOCAL_USER>",
+    "<INTERNAL_PROJECT_NAME>",
+    "<ORG_NAME>"
+  ]
+}

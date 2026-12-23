@@ -1,4 +1,6 @@
 ---
+name: obsidian-closure-loop
+description: Use for Codex task closure workflows that require requirement confirmation, plan, execution evidence, trace, and Obsidian synchronization.
 title: "obsidian-closure-loop"
 version: "1.0"
 scope: "delivery-loop"

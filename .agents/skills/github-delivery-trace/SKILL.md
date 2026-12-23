@@ -1,4 +1,6 @@
 ---
+name: github-delivery-trace
+description: Use for GitHub delivery trace workflows that require sanitization evidence, publish trace, and reproducible release records.
 title: "github-delivery-trace"
 version: "1.0"
 scope: "publish-governance"

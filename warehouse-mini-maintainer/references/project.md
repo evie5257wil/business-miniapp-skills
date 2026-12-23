@@ -5,7 +5,7 @@
 - Product: Business Management Department warehouse materials in/out Mini Program.
 - Platform: WeChat Mini Program with WeChat Cloud Development.
 - Latest known version: v1.9.1, dated 2026-06-05.
-- Latest known local source: `业务管理部仓库管理小程序/files10/warehouse-mini`.
+- Latest known local source: `综合业务运维部仓库管理小程序/files10/warehouse-mini`.
 - Key deployment folder: `cloudfunctions/warehouseApi`.
 
 ## Business Scope
@@ -14,7 +14,7 @@ The system manages warehouse materials for three teams:
 
 - 清道
 - 清运
-- 医废
+- 专项作业组
 
 Core functions include inbound registration, outbound registration, photos with watermark, inventory query, in/out records, stocktaking, return-to-stock, return-to-supplier, summary reports, Excel export, account management, and operation logs.
 
@@ -24,7 +24,7 @@ Known login identities:
 
 - 清道班组长
 - 清运班组长
-- 医废班组长
+- 专项作业组班组长
 - 中层管理人员
 - 分管领导
 

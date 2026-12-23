@@ -1,4 +1,6 @@
 ---
+name: personal-skill-release-kit
+description: Use for creating, updating, sanitizing, versioning, and preparing personal Skills for release or GitHub publication.
 title: "personal-skill-release-kit"
 version: "1.0"
 scope: "skill-governance"
