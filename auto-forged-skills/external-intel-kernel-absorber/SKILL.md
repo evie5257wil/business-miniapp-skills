@@ -19,6 +19,7 @@ description: >-
 ## 3. 历史纠偏沉淀红线（`Prompt-RSI × RHE`）
 - 严禁字面理解『全部安装』去装重型 Docker/npm 全家桶，坚持只吸数学/算法微核、零常驻膨胀。
 - 未脱敏企业合规文档报价、税号、身份证与密钥严禁外发上云。
+- **[AutoSkill-MERGE 轨迹沉淀 · 22次复用]** 覆盖外部 `x.com / arXiv / GitHub / HuggingFace` 链接与反向挖掘候选的第一性原理三层弃壳取核裁决及 SQL 总账单核销。
 
 ## 4. 非黑即白真实验收门禁
 - 完结前必须运行并贴出实测结果：`~/.local/bin/agy-verify --tier0`（严禁拿静态 dry-run 或表面 `exit 0` 冒充真实验收）。
