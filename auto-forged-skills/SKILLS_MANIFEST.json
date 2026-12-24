@@ -1,0 +1,19 @@
+{
+  "schema": "loop-os-skills-manager-portfolio/v14.1",
+  "inspired_by": "xingkongliang/skills-manager",
+  "roots_scanned": [
+    "$HOME/.gemini/config/skills",
+    "$LOOP_ROOT/.agents/skills"
+  ],
+  "promoted_skills_count": 7,
+  "promoted_skills": [
+    "external-intel-kernel-absorber",
+    "first-principles-100x-rsi-audit",
+    "headless-mobile-remote-ops",
+    "interrupted-thread-handoff",
+    "organ5-autonomous-router",
+    "personal-ai-architect",
+    "quant-m1-soak-reconciler"
+  ],
+  "deprecated_skills": []
+}
