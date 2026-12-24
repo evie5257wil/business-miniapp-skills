@@ -5,12 +5,14 @@
     "$HOME/.gemini/config/skills",
     "$LOOP_ROOT/.agents/skills"
   ],
-  "promoted_skills_count": 7,
+  "promoted_skills_count": 9,
   "promoted_skills": [
+    "dual-entity-evidence-firewall",
     "external-intel-kernel-absorber",
     "first-principles-100x-rsi-audit",
     "headless-mobile-remote-ops",
     "interrupted-thread-handoff",
+    "office-visual-loop",
     "organ5-autonomous-router",
     "personal-ai-architect",
     "quant-m1-soak-reconciler"
