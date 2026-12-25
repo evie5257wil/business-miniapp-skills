@@ -19,6 +19,7 @@ description: >-
 ## 3. 历史纠偏沉淀红线（`Prompt-RSI × RHE`）
 - 严禁把同进程 Python `import` 单测或表面 `exit 0` 当成真实验收，必须验证真实子进程、后台 `launchd` TCC 边界与双库一致性。
 - 严禁拉起桌面阻塞弹窗；所有收益指标必须附真实测量基线，无净收益增肥常驻层的改动一律淘汰。
+- **[SkillClaw-MERGE 跨线程集体沉淀 · 4次复用]** 覆盖「第一性原理极限反查审计、GitHub 缺口反向挖掘、Obsidian 第二大脑双向同步」场景
 
 ## 4. 非黑即白真实验收门禁
 - 完结前必须运行并贴出实测结果：`~/.local/bin/agy-verify --tier0`（严禁拿静态 dry-run 或表面 `exit 0` 冒充真实验收）。
