@@ -5,8 +5,9 @@
     "$HOME/.gemini/config/skills",
     "$LOOP_ROOT/.agents/skills"
   ],
-  "promoted_skills_count": 9,
+  "promoted_skills_count": 10,
   "promoted_skills": [
+    "dean-hypothesis-scale-prover",
     "dual-entity-evidence-firewall",
     "external-intel-kernel-absorber",
     "first-principles-100x-rsi-audit",
